@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex 语音助手 · 使用说明书</title>
+<style>
+*{box-sizing:border-box}html{background:#edf3f7;color:#152e45;font:16px/1.68 "Microsoft YaHei UI","Segoe UI",sans-serif}body{margin:0}main{margin:24px auto 48px;max-width:932px;padding:40px 48px 25px;background:white;box-shadow:0 6px 30px #19365c0d;border-radius:16px}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:20px}header{color:#0062b4;font-size:14px;letter-spacing:1px;font-weight:650}header span{display:flex;align-items:center;gap:10px}small,footer{color:#566f84;font-size:13px}button{color:#164f7e;border:1px solid #bdcfdf;border-radius:8px;background:white;padding:6px 14px;font:inherit;cursor:pointer}
+h1{font-size:32px;line-height:1.34;letter-spacing:-.6px;margin:19px 0 6px}h2{font-size:20px;line-height:1.3;margin:26px 0 12px;border-top:1px solid #dbe5ea;padding-top:22px}h3{font-size:16px;margin:8px 0}p{margin:6px 0}b,strong{color:#103d64}kbd,code{display:inline-block;font:600 .9em "Segoe UI","Microsoft YaHei UI",sans-serif;background:#edf3fa;color:#124d80;border-radius:5px;padding:1px 6px;overflow-wrap:anywhere}kbd{border:1px solid #c6daeb;border-bottom-width:2px}ol{padding-left:1.5em;margin:10px 0}li{margin:7px 0}li::marker{color:#0062b4;font-weight:700}.hero{background:#edf6ff;border-radius:15px;display:grid;grid-template-columns:220px 1fr;padding:22px 25px 16px 14px;margin:22px 0 16px;align-items:center;gap:20px}.hero p{margin:8px 0}.aside{background:#f4f8fa;padding:12px 17px;border-left:4px solid #5486a8;border-radius:4px;font-size:14px}.hero svg{width:100%}.dot{display:inline-block;width:12px;height:12px;border-radius:100%;margin-right:6px;background:var(--color)}.states{display:grid;grid-template-columns:1fr 1fr;gap:6px 15px;font-size:15px}.states span{display:flex;align-items:baseline;gap:4px}.states b{min-width:3.8em}dl{margin:5px 0}dt{font-weight:bold;float:left;color:#124d80}dd{margin:0 0 14px 8.4em}footer{border-top:1px solid #dbe5ea;padding-top:14px;margin-top:20px}a{color:#0062b4;text-decoration:none}.sub{color:#4c6478}.split{break-before:page}details{margin:14px 0}summary{cursor:pointer;color:#18507d}
+@media(max-width:700px){main{margin:0;padding:22px 18px;border-radius:0}.hero,.states{grid-template-columns:1fr}.hero svg{width:180px;margin:auto}.hero{padding:15px;gap:0}dt{float:none}dd{margin:4px 0 14px}h1{font-size:26px}footer{display:block}}
+@media print{@page{size:A4;margin:16mm}html{font-size:11pt;background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}main{padding:0;margin:0;box-shadow:none}button{display:none}.hero{grid-template-columns:170px 1fr;padding:10px}.states{grid-template-columns:1fr 1fr}h1{font-size:24px}h2{font-size:18px;margin:16px 0 9px;padding-top:14px}li{margin:5px 0}dd{margin-bottom:9px}footer{margin-top:14px}}
+</style></head>
+<body><main>
+<header><span><svg width="32" height="32" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#0067c3"/><path d="M14 27v10m9-17v24m9-31v38m9-29v20m9-15v10" stroke="white" stroke-width="5" stroke-linecap="round"/></svg>CODEX　/　语音助手</span><button onclick="window.print()">打印 / 保存 PDF</button></header>
+<h1>按住鼠标 5 说话，松开后本地转写</h1>
+<p class="sub">第一次启动只试音。选好对话并关闭试音后，松开按键就能发送，切换窗口不会改变目标。</p>
+<section class="hero">
+<svg viewBox="0 0 220 184" role="img" aria-label="鼠标左侧两颗按键中靠近鼠标前端的为鼠标 5">
+<path d="M136 14C98 14 82 35 82 87s14 81 54 81 54-28 54-81-16-73-54-73Z" fill="#fff" stroke="#6f94b1" stroke-width="2.4"/>
+<path d="M136 14V73M84 76Q136 64 188 76" fill="none" stroke="#93adc2" stroke-width="2"/>
+<rect x="129" y="26" width="14" height="32" rx="7" fill="#c3daea" stroke="#7696ae"/>
+<rect x="77" y="46" width="12" height="32" rx="5" fill="#0067c3" stroke="#004b93"/>
+<rect x="77" y="84" width="12" height="30" rx="5" fill="#c4d5e2" stroke="#90a9be"/>
+<path d="M8 62H72" stroke="#0067c3" stroke-width="2"/><path d="M8 101H72" stroke="#94adbf"/>
+<g font-family="Microsoft YaHei UI" font-size="13" font-weight="bold"><text x="8" y="54" fill="#0067c3">鼠标 5</text><text x="8" y="94" fill="#647f98">鼠标 4</text><text x="118" y="128" fill="#647f98">掌心</text></g>
+</svg>
+<div><p><b>① 按住</b>　用拇指按住靠近鼠标头部的前进键。稍等半秒，开始说话。</p>
+<p><b>② 说出指令</b>　初次建议说「请只回复，语音正常」。说完稍停，在 60 秒内松手。</p>
+<p><b>③ 松开</b>　试音时右键托盘图标查看文字。发送模式下到所选的 Codex 对话查看回复。</p>
+<p><b>说错了？</b> 保持按住鼠标键，先按 <kbd>Esc</kbd>，再松手。已提交的消息无法用此键撤回。</p></div></section>
+<div class="aside"><b>找不到助手？</b> 点击任务栏右侧的 <b>∧</b>，找圆形声波图标。悬停看状态，右键打开菜单。退出后可在项目的 build 目录双击 <b>CodexVoice.exe</b> 再启动。</div>
+<h2>第一次使用，先试音</h2>
+<ol><li>右键声波图标，确认「仅试音」已勾选。默认跟随 Windows 输入设备，也可在「麦克风」中指定设备。</li>
+<li>按住说话，松开后再右键看菜单顶部的识别文字。只有你主动打开菜单时才显示，最多显示前 38 个字符。</li>
+<li>在「发送到」中选一个本机对话，核对标题后<b>取消勾选「仅试音，不发送」</b>。此后松开就发送。重启会保留试音设置。</li></ol>
+<h2>声波图标怎么看</h2>
+<div class="states">
+<span><b><i class="dot" style="--color:#0067c3"></i>蓝色</b>就绪，可以按键说话</span>
+<span><b><i class="dot" style="--color:#dc143c"></i>红色</b>正在打开麦克风或录音</span>
+<span><b><i class="dot" style="--color:#6e3cd8"></i>紫色</b>正在识别或投递，悬停看进度</span>
+<span><b><i class="dot" style="--color:#00905d"></i>绿色</b>已取走或排队，任务可能仍在运行</span>
+<span><b><i class="dot" style="--color:teal"></i>青色</b>试音待机，不会发送</span>
+<span><b><i class="dot" style="--color:slategray"></i>灰色</b>已暂停，按键恢复原用途</span>
+<span style="grid-column:1/-1"><b><i class="dot" style="--color:darkorange"></i>橙色</b>正在启动、等待对话取走消息或出现问题。悬停看原因，先检查对话再决定是否重发。</span>
+</div>
+<section class="split">
+<h2>更改按键和发送目标</h2>
+<dl>
+<dt>改按键</dt><dd>右键 → <b>更改按键</b>。可选鼠标 4、鼠标 5、中键、F9、F10 或组合键。选「自定义按键…」可勾选 Ctrl、Alt、Shift，再选主键并保存。字母、数字和空格须配合 Ctrl 或 Alt。保存后立即生效，重启也保留。</dd>
+<dt>恢复默认</dt><dd>更改按键 → <b>鼠标 5（默认）</b>。助手启用时会占用绑定的按键。如果希望保留单按前进，可选 <b>Ctrl + 鼠标 5</b>，先按 Ctrl，再按侧键，说完先松侧键。</dd>
+<dt>换对话</dt><dd>右键 → <b>发送到</b> → 选择最近的本机对话。勾号表示当前目标，同名时核对 ID 末五位。也可点击「刷新最近对话列表」后重新打开菜单。</dd>
+<dt>绑定较早对话</dt><dd>在 Codex 打开目标对话，按 <kbd>Ctrl + Alt + L</kbd> 复制链接，右键声波图标 → 发送到 → <b>绑定已复制的对话链接或 ID</b>。再打开菜单核对标题。只支持本机未归档的普通对话。</dd>
+<dt>切回初始目标</dt><dd>发送到 → <b>首次绑定的对话</b>。每条指令在按下时锁定目标。指定对话失效时停止发送，不会改发到其他会话。</dd>
+</dl>
+<h2>使用中遇到问题</h2>
+<dl>
+<dt>游戏里没反应</dt><dd>先在普通桌面试音，确认鼠标驱动把侧键映射为「前进」。支持原始输入的游戏可能也会收到侧键。可改用其他键，或在游戏内取消冲突绑定。</dd>
+<dt>收不到声音</dt><dd>检查麦克风静音键以及 Windows 设置 → 隐私和安全性 → 麦克风 → 允许桌面应用访问麦克风。插拔设备后选「重启识别服务」再选麦克风。短按、静音、超时或音频中断会丢弃本次输入。</dd>
+<dt>发了没回复</dt><dd>先核对目标和试音开关。忙碌的对话会排队，已有任务可能还在等待审批。若显示「已排队」，在 Codex 手动打开该对话并检查登录及网络。超时不会自动重发，避免重复执行。</dd>
+<dt>暂停或关闭</dt><dd>右键 → <b>暂停并释放按键</b>，再次选「恢复使用」即可。退出只结束本次运行；若以后不想自动启动，先取消「登录 Windows 后自动启动」，再选择「退出并释放按键」。</dd>
+</dl>
+<div class="aside"><b>隐私与权限</b>　按住才打开麦克风。语音在本机识别，助手不保存录音，日志不写转写原文。正常模式会把文字提交给所选 Codex 对话，按其账号、权限和历史设置处理。涉及删除、上传或修改重要文件时，建议说清楚「先列计划，等我确认」。助手静默运行，系统麦克风标识和 Codex 自有通知由各自设置控制。</div>
+<footer><span>CodexVoicePTT　1.1　·　Windows 11</span><span>MITNC-1.0　·　独立社区项目</span></footer>
+</section></main></body></html>
